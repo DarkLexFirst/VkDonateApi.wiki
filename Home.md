@@ -1,1 +1,1 @@
-Welcome to the VkDonateApi wiki!
+Вся информация на [сайте](https://vkdonate.ru).
